@@ -10,9 +10,6 @@ Welcome to the MAGinator-COMP383 wiki!
 * Assess MAGinator output and determine its success with identifying different strains
 * Provide documentation of our process in our GitHub
 
-
-# Non-Goals
-
 # Proposed Solution
 
 # Workflow
