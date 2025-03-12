@@ -1,13 +1,15 @@
-Welcome to the MAGinator-COMP383 wiki!
+Welcome to the MAGinator-COMP383 wiki
 
-#Overview
+# Overview
 
-#Context
+# Context
 
-#Goals
+# Goals
 
-#Non-Goals
+# Non-Goals
 
-#Proposed Solution
+# Proposed Solution
 
-#Milestones
+# Workflow
+
+# Milestones
