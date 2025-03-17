@@ -13,8 +13,6 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 
 # Proposed Solution
 
-# Workflow
-
 # Milestones
 ![image](https://github.com/user-attachments/assets/d2d9ee8e-7018-4602-8ddc-d72141ba8b41)
 
