@@ -14,5 +14,5 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 # Proposed Solution
 
 # Milestones
-![image](https://github.com/user-attachments/assets/d2d9ee8e-7018-4602-8ddc-d72141ba8b41)
+![image](https://github.com/user-attachments/assets/4d9f90c2-1ba8-4f85-bccd-f450a53de644)
 
