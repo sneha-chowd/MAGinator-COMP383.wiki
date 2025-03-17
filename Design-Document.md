@@ -16,4 +16,5 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 # Workflow
 
 # Milestones
-![image](https://github.com/user-attachments/assets/e5e18830-5624-48c1-89b8-fd717d0bce00)
+![image](https://github.com/user-attachments/assets/d2d9ee8e-7018-4602-8ddc-d72141ba8b41)
+
