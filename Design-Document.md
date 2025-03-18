@@ -19,6 +19,7 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 4) Run vamb and remove any bins with a low amount of base pairs as they are poor quality and can lead to issues while classifying with MAGinator
 5) Run MAGinator
 6) Compare the results of MAGinator to the expected results using statistical tests and create visualizations of them in R
+
 Notes: Steps 3 and 4 can be done by using the reads_to_bins.Snakefile provided in MAGinators recommended_workflow directory
 
 ![Workflow](https://github.com/sneha-chowd/MAGinator-COMP383/blob/main/workflow.png)
