@@ -20,7 +20,7 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 5) Run MAGinator
 6) Compare the results of MAGinator to the expected results using statistical tests and create visualizations of them in R
 Notes: Steps 3 and 4 can be done by using the reads_to_bins.Snakefile provided in MAGinators recommended_workflow directory
-![Workflow](workflow.png).
+![Workflow](https://github.com/sneha-chowd/MAGinator-COMP383/blob/main/workflow.png)
 
 # Milestones
 ![image](https://github.com/user-attachments/assets/4d9f90c2-1ba8-4f85-bccd-f450a53de644)
