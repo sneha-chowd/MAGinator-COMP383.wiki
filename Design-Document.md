@@ -13,6 +13,8 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 
 # Proposed Solution
 
+The following dependencies and databases are required: snakemake, mamba, maginator, and the GTDB-tk database.
+
 1) Download the fastq files
 2) Evaluate the read quality so that if we do not get the results we expect from MAGinator the poor inputs are not the reason why
 3) Use minimap2 along with samtools to create a BAM file from the fastq files
