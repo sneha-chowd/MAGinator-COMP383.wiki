@@ -42,5 +42,6 @@ Note: Steps 3 and 4 can be done by using the reads_to_bins.Snakefile provided in
 ![Workflow](https://github.com/sneha-chowd/MAGinator-COMP383/blob/main/workflow.png)
 
 # Milestones
-![image](https://github.com/user-attachments/assets/4d9f90c2-1ba8-4f85-bccd-f450a53de644)
+![image](https://github.com/user-attachments/assets/b1f67610-8319-4b4d-94fd-b4a48fb815a5)
+
 
