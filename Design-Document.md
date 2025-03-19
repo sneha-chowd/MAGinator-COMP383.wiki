@@ -34,7 +34,7 @@ The following dependencies and databases are required: snakemake, mamba, maginat
 2) Evaluate the read quality so that if we do not get the results we expect from MAGinator, the poor inputs are not the reason why
 3) Use minimap2 along with samtools to create a BAM file from the fastq files
 4) Run vamb and remove any bins with a low amount of base pairs as they are poor quality and can lead to issues while classifying with MAGinator
-5) Run MAGinator
+5) Run MAGinator using vamb output file
 6) Compare the results of MAGinator to the expected results using statistical tests and create visualizations of them in R
 
 Note: Steps 3 and 4 can be done by using the reads_to_bins.Snakefile provided in MAGinators recommended_workflow directory
