@@ -25,6 +25,8 @@ With our project, we aim to answer a question posed by The Putonti Lab of whethe
 
 # Proposed Solution
 
+We will run the test data provided on the MAGinator github to make sure it works and we get the same output as them, then run the data provided by Dr.Putonti.
+
 The following dependencies and databases are required: snakemake, mamba, maginator, and the GTDB-tk database.
 
 1) Download the fastq files
