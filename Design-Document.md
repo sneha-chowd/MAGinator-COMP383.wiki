@@ -43,4 +43,6 @@ Note: Steps 3 and 4 can be done by using the reads_to_bins.Snakefile provided in
 # Milestones
 ![image](https://github.com/user-attachments/assets/b1f67610-8319-4b4d-94fd-b4a48fb815a5)
 
+# Implementation Unsuccessful
+Switched to StrainPhLan (https://github.com/biobakery/MetaPhlAn/wiki/StrainPhlAn-4.1)
 
