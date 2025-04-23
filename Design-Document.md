@@ -12,7 +12,7 @@ Setubal JC. Metagenome-assembled genomes: concepts, analogies, and challenges. B
 
 
 # Context
-With our project, we aim to answer a question posed by The Putonti Lab of whether or not we can discriminate between related bacterial strains in a microbial community. The MAGinator pipeline claims that it can do so. It is a newer tool that is still being tested and developed. To assess the quality of MAGinator we will compare the output of the pipeline and the number/types of strains it identifies, to the sample data provided by Dr. Putonti. Based on what we know about the sample data (whether or not it contains multiple strains), we can determine just how successful MAGinator was.
+With our project, we aim to answer a question posed by The Putonti Lab of whether or not we can discriminate between related bacterial strains in a microbial community. The MAGinator pipeline claims to do so. It is a newer tool that is still being tested and developed. To assess the quality of MAGinator we will compare the output of the pipeline and the number/types of strains it identifies, to the sample data provided by Dr. Putonti. Based on what we know about the sample data (whether or not it contains multiple strains), we can determine just how successful MAGinator was. StrainPhlAn, part of MetaPhlAn, is another tool that is supposedly able to identify bacterial species down to the strain level. We will also test this tool in its ability to answer the question of our project. 
 
 # Goals and Non-Goals
 ### Goals
